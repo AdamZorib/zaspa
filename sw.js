@@ -1,5 +1,5 @@
 // Tylko własny katalog aplikacji i tylko wybrane przez trenera, kompletne pakiety.
-const wersja='9f979bf23341f4a1',scope=self.registration.scope,prefix='zaspa@'+scope+'#',znacznik=scope+'__gotowe__';
+const wersja='7e957d403738407d',scope=self.registration.scope,prefix='zaspa@'+scope+'#',znacznik=scope+'__gotowe__';
 self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 self.addEventListener('message',e=>{if(e.data==='wersja')e.ports[0]?.postMessage(wersja)});
