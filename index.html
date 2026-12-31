@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pl" data-marka="ZASPA" data-znak="Zuraw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ZASPA · Akademia Tenisa Stołowego</title>
+<link rel="icon" href="materialy/zaspa/Zuraw/favicon.svg"><meta name="description" content="ZASPA. Akademia Tenisa Stołowego by MRKS Gdańsk ’53. Treningi, ćwiczenia i filmy dla trenerów dzieci."><meta name="theme-color" content="#0a111c">
+<style>/* przed app.css: wartości zapasowe dla starszych przeglądarek (bez dvh i aspect-ratio) */
+body.hala,.hala #widok,.hl{height:100vh} @supports not (aspect-ratio:1/1){.p3-ob{min-height:300px}}
+#pasek{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 18px;background:#ffe9c2;color:#10203a;font-weight:600} #pasek[hidden]{display:none} #pasek span{flex:1 1 260px} #pasek button{min-height:40px;padding:4px 14px;border:2px solid #10203a;border-radius:8px;background:none;color:inherit;font:inherit;cursor:pointer} #pasek [data-x]{border:0;padding:4px 8px} #pasek svg{display:block;width:22px;height:22px} .hala #pasek{position:fixed;left:0;right:0} @media print{#pasek{display:none}}</style>
+<link rel="stylesheet" href="materialy/app.css"><link rel="stylesheet" href="materialy/zaspa/styl.css"></head><body>
+<a class="skip" href="#widok" onclick="event.preventDefault();document.getElementById('widok').focus()">Przejdź do treści</a>
+<header class="gora"><a class="logo" href="#/"><i></i>ZASPA</a><nav aria-label="Główna"><a href="#/" data-w="start">Program</a><a href="#/cwiczenia" data-w="cwiczenia">Ćwiczenia</a><a href="#/grupa" data-w="grupa">Moja grupa</a><a href="#/poradnik" data-w="poradnik">Poradnik</a><a href="#/druk" data-w="druk">Druk</a></nav></header>
+<div id="pasek" role="alert" hidden></div>
+<script>Object.hasOwn=Object.hasOwn||function(o,k){return Object.prototype.hasOwnProperty.call(o,k)};</script>
+<main id="widok" tabindex="-1"></main><noscript>Ten materiał wymaga JavaScript.</noscript>
+<script src="filmy-3d/lista.js"></script><script src="filmy-3d/rozdzialy.js"></script><script src="pokazy-dla-dzieci/lista.js"></script><script src="pierwsze-proby/lista.js"></script><script src="filmy/lista.js"></script><script src="materialy/glos/lista.js"></script><script src="materialy/app.js"></script>
+<script>if(!window.TP_OK&&!document.getElementById('widok').innerHTML)document.getElementById('widok').innerHTML='<h1>Program się nie uruchomił</h1><p>Najczęściej powodem jest stara przeglądarka albo brak folderu „materialy” obok pliku index.html. Skopiuj cały folder programu i otwórz go w aktualnym Chrome, Edge albo Safari. Treningi możesz też otworzyć jako pliki PDF z folderu „druk”.</p>';</script></body></html>
