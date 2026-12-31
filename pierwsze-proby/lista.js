@@ -1,1 +1,1 @@
-window.PIERWSZE_TP={"start-podbijanki":11.033,"start-kelner":22.867,"start-bebenki":15,"start-sztafeta":25.2,"start-tygrys":19.4,"start-dookola-swiata":16.033,"start-nalesnik":21.333,"start-mini-stol":15.4};
+window.PIERWSZE_TP={"start-podbijanki":11.033,"start-kelner":22.867,"start-bebenki":15,"start-sztafeta":25.2,"start-tygrys":19.4,"start-dookola-swiata":16.033,"start-nalesnik":21.333,"start-mini-stol":15.4,"wariant-szuflada":27.233,"wariant-dlon":33.367};
